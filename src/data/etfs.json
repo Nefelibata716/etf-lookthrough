@@ -1,0 +1,258 @@
+[
+  {
+    "ticker": "VOO",
+    "name": "Vanguard S&P 500 ETF",
+    "category": "broad",
+    "expenseRatio": 0.0003,
+    "asOf": "2026-12-17",
+    "qdiiNote": "国内场内标普500 QDII常有单日限购或高溢价，可对照 IVV / SCHG",
+    "holdings": {
+      "AAPL": 0.071,
+      "NVDA": 0.068,
+      "MSFT": 0.063,
+      "AMZN": 0.039,
+      "META": 0.026,
+      "GOOGL": 0.038,
+      "TSLA": 0.022,
+      "BRK.B": 0.017,
+      "AVGO": 0.019,
+      "JPM": 0.013,
+      "LLY": 0.013,
+      "UNH": 0.010
+    }
+  },
+  {
+    "ticker": "IVV",
+    "name": "iShares Core S&P 500 ETF",
+    "category": "broad",
+    "expenseRatio": 0.0003,
+    "asOf": "2026-12-17",
+    "qdiiNote": "同跟踪标普500指数，与 VOO 费率持平、核心持仓几乎一致",
+    "holdings": {
+      "AAPL": 0.071,
+      "NVDA": 0.068,
+      "MSFT": 0.063,
+      "AMZN": 0.039,
+      "META": 0.026,
+      "GOOGL": 0.038,
+      "TSLA": 0.022,
+      "BRK.B": 0.017,
+      "AVGO": 0.019,
+      "JPM": 0.013,
+      "LLY": 0.013,
+      "UNH": 0.010
+    }
+  },
+  {
+    "ticker": "QQQ",
+    "name": "Invesco QQQ Trust",
+    "category": "growth",
+    "expenseRatio": 0.002,
+    "asOf": "2026-12-17",
+    "qdiiNote": "场内纳指100 QDII常限购或溢价，长持低费率平替优先看 QQQM",
+    "holdings": {
+      "AAPL": 0.089,
+      "NVDA": 0.085,
+      "MSFT": 0.079,
+      "AMZN": 0.056,
+      "AVGO": 0.048,
+      "META": 0.037,
+      "GOOGL": 0.051,
+      "TSLA": 0.036,
+      "COST": 0.027,
+      "NFLX": 0.024,
+      "AMD": 0.014,
+      "PEP": 0.013
+    }
+  },
+  {
+    "ticker": "QQQM",
+    "name": "Invesco NASDAQ 100 ETF",
+    "category": "growth",
+    "expenseRatio": 0.0015,
+    "asOf": "2026-12-17",
+    "qdiiNote": "与 QQQ 跟踪同一纳指100指数，费率低 5bps，适合长期持有",
+    "holdings": {
+      "AAPL": 0.089,
+      "NVDA": 0.085,
+      "MSFT": 0.079,
+      "AMZN": 0.056,
+      "AVGO": 0.048,
+      "META": 0.037,
+      "GOOGL": 0.051,
+      "TSLA": 0.036,
+      "COST": 0.027,
+      "NFLX": 0.024,
+      "AMD": 0.014,
+      "PEP": 0.013
+    }
+  },
+  {
+    "ticker": "VGT",
+    "name": "Vanguard Information Technology ETF",
+    "category": "tech",
+    "expenseRatio": 0.001,
+    "asOf": "2026-12-17",
+    "qdiiNote": "纯信息技术板块，不含 AMZN / META / GOOGL / TSLA，与 XLK 高度重合",
+    "holdings": {
+      "AAPL": 0.168,
+      "NVDA": 0.155,
+      "MSFT": 0.136,
+      "AVGO": 0.049,
+      "CRM": 0.022,
+      "ORCL": 0.021,
+      "AMD": 0.017,
+      "ADBE": 0.016,
+      "CSCO": 0.015,
+      "ACN": 0.014,
+      "TXN": 0.012,
+      "QCOM": 0.012
+    }
+  },
+  {
+    "ticker": "XLK",
+    "name": "Technology Select Sector SPDR Fund",
+    "category": "tech",
+    "expenseRatio": 0.0009,
+    "asOf": "2026-12-17",
+    "qdiiNote": "标普500科技精选，前三大（AAPL/NVDA/MSFT）占比集中度高",
+    "holdings": {
+      "AAPL": 0.148,
+      "NVDA": 0.145,
+      "MSFT": 0.132,
+      "AVGO": 0.052,
+      "CRM": 0.031,
+      "ORCL": 0.029,
+      "CSCO": 0.024,
+      "ACN": 0.023,
+      "ADBE": 0.022,
+      "AMD": 0.021,
+      "TXN": 0.018,
+      "QCOM": 0.018
+    }
+  },
+  {
+    "ticker": "SCHG",
+    "name": "Schwab U.S. Large-Cap Growth ETF",
+    "category": "growth",
+    "expenseRatio": 0.0004,
+    "asOf": "2026-12-17",
+    "qdiiNote": "超低费率大盘成长，可作为 QQQ / 纳指成长方向的低费平替",
+    "holdings": {
+      "AAPL": 0.118,
+      "NVDA": 0.112,
+      "MSFT": 0.104,
+      "AMZN": 0.068,
+      "META": 0.045,
+      "GOOGL": 0.064,
+      "AVGO": 0.039,
+      "TSLA": 0.035,
+      "LLY": 0.027,
+      "V": 0.021,
+      "MA": 0.019,
+      "COST": 0.018
+    }
+  },
+  {
+    "ticker": "MAGS",
+    "name": "Roundhill Magnificent Seven ETF",
+    "category": "tech",
+    "expenseRatio": 0.0029,
+    "asOf": "2026-12-17",
+    "hasSwap": true,
+    "qdiiNote": "等权持有美股七巨头，通过掉期合约实现敞口，波动集中度极高",
+    "holdings": {
+      "AAPL": 0.143,
+      "NVDA": 0.143,
+      "MSFT": 0.143,
+      "AMZN": 0.143,
+      "META": 0.143,
+      "GOOGL": 0.143,
+      "TSLA": 0.142
+    }
+  },
+  {
+    "ticker": "MAGP",
+    "name": "Roundhill Magnificent Seven Covered Call ETF",
+    "category": "tech",
+    "expenseRatio": 0.0099,
+    "asOf": "2026-12-17",
+    "hasSwap": true,
+    "qdiiNote": "七巨头策略型 ETF，含掉期/期权收益结构，费率较高且上行弹性受限",
+    "holdings": {
+      "AAPL": 0.143,
+      "NVDA": 0.143,
+      "MSFT": 0.143,
+      "AMZN": 0.143,
+      "META": 0.143,
+      "GOOGL": 0.143,
+      "TSLA": 0.142
+    }
+  },
+  {
+    "ticker": "SMH",
+    "name": "VanEck Semiconductor ETF",
+    "category": "semi",
+    "expenseRatio": 0.0035,
+    "asOf": "2026-12-17",
+    "qdiiNote": "半导体龙头集中度更高（NVDA + TSM 占比突出）",
+    "holdings": {
+      "NVDA": 0.205,
+      "TSM": 0.128,
+      "AVGO": 0.078,
+      "AMD": 0.049,
+      "TXN": 0.046,
+      "QCOM": 0.044,
+      "AMAT": 0.043,
+      "MU": 0.042,
+      "KLAC": 0.041,
+      "LRCX": 0.040,
+      "ASML": 0.039,
+      "INTC": 0.032
+    }
+  },
+  {
+    "ticker": "SOXX",
+    "name": "iShares Semiconductor ETF",
+    "category": "semi",
+    "expenseRatio": 0.0035,
+    "asOf": "2026-12-17",
+    "qdiiNote": "与 SMH 同费率，单只权重上限更分散，可互为半导体平替",
+    "holdings": {
+      "AVGO": 0.088,
+      "NVDA": 0.084,
+      "AMD": 0.074,
+      "TXN": 0.062,
+      "QCOM": 0.059,
+      "AMAT": 0.044,
+      "MU": 0.043,
+      "LRCX": 0.042,
+      "KLAC": 0.041,
+      "TSM": 0.041,
+      "INTC": 0.039,
+      "ADI": 0.038
+    }
+  },
+  {
+    "ticker": "SCHD",
+    "name": "Schwab U.S. Dividend Equity ETF",
+    "category": "dividend",
+    "expenseRatio": 0.0006,
+    "asOf": "2026-12-17",
+    "qdiiNote": "高股息价值风格，与科技/纳指类 ETF 持仓重合度极低，适合分散对冲",
+    "holdings": {
+      "BMY": 0.045,
+      "BLK": 0.043,
+      "CSCO": 0.042,
+      "HD": 0.041,
+      "CVX": 0.041,
+      "TXN": 0.040,
+      "AMGN": 0.040,
+      "LMT": 0.039,
+      "PEP": 0.039,
+      "KO": 0.038,
+      "ABBV": 0.038,
+      "VZ": 0.037
+    }
+  }
+]

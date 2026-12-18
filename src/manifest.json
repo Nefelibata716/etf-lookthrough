@@ -1,0 +1,24 @@
+{
+  "name": "美股ETF持仓穿透",
+  "appid": "",
+  "description": "美股 ETF 持仓重合度计算与平替对照工具",
+  "versionName": "0.1.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "postcss": true,
+      "minified": true
+    },
+    "usingComponents": true
+  },
+  "h5": {
+    "title": "美股 ETF 持仓穿透与平替对照",
+    "router": {
+      "mode": "hash"
+    }
+  }
+}

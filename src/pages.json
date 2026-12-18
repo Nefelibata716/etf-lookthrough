@@ -1,0 +1,22 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "美股 ETF 持仓穿透"
+      }
+    },
+    {
+      "path": "pages/overlap/index",
+      "style": {
+        "navigationBarTitleText": "限购 / 平替对照"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "美股 ETF 持仓穿透",
+    "navigationBarBackgroundColor": "#FFFFFF",
+    "backgroundColor": "#F4F5F7"
+  }
+}
